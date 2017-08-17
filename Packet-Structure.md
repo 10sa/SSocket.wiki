@@ -15,13 +15,12 @@
 
   * 3        : Data <br> Any data.
 
-  * 4        : Segmentation Send. <br> Data is split and encrypted and transmitted.
-
-  * 5 ~ 9999 : SSocket Protocol Reversed.
+  * 4 ~ 9999 : SSocket Protocol Reversed.
 
   * 10000~   : User defined pakcet type. <br> free space.
 
  ## Extra data bit
-  * 1 << 1           : Segment.
-  * 1 << 2 ~ 1 << 24 : SSocket Protocol Reversed.
+  * 1 << 1           : Start Segmentation Send.
+  * 1 << 2           : Segment Packet.
+  * 1 << 3 ~ 1 << 24 : SSocket Protocol Reversed.
   * 1 << 25 ~        : User defined extra data bit.
