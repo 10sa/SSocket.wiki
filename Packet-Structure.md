@@ -8,7 +8,7 @@
 
   * Data size      : long <br> packet data size.
 
-  * Extra data bit : long <br> extra data bits. (Reversed)
+  * Extra data bit : long <br> extra data bits.
 
  ## Packet types
   * 1 ~ 2    : SSocket Protocol Reverse <br> SSocket key exchange packet type.
