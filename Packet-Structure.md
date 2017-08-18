@@ -16,7 +16,7 @@
 
    * 2 : Client Hello <br> Packet type for plaintext key exchange between server and client.
 
-   * 3 : Data <br> Packet type for data transmit 
+   * 3 : Data <br> Packet type for data transmission.
 
    * 4 ~ 9999 : Reserved.
 
