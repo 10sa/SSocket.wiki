@@ -20,7 +20,7 @@
   * 10000~   : User defined pakcet type. <br> free space.
 
  ## Extra data bit
-  * 1 << 1           : Start Segmentation Send.
-  * 1 << 2           : Segment Packet.
-  * 1 << 3 ~ 1 << 24 : SSocket Protocol Reversed.
-  * 1 << 25 ~        : User defined extra data bit.
+  * 1           : Start Segmentation Send.
+  * 1 << 1           : Segment Packet.
+  * 1 << 2 ~ 1 << 23 : SSocket Protocol Reversed.
+  * 1 << 24 ~        : User defined extra data bit.
