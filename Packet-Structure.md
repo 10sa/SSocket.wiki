@@ -11,16 +11,22 @@
   * Extra data bit : long <br> extra data bits.
 
  ## Packet types
-  * 1 ~ 2    : SSocket Protocol Reverse <br> SSocket key exchange packet type.
+  ### SSocket Protocol
+   * 1 : Server Hello <br> Packet type for plaintext key exchange between server and client.
 
-  * 3        : Data <br> Any data.
+   * 2 : Client Hello <br> Packet type for plaintext key exchange between server and client.
 
-  * 4 ~ 9999 : SSocket Protocol Reversed.
+   * 3 : Data <br> Packet type for data transmit 
 
-  * 10000~   : User defined pakcet type. <br> free space.
+   * 4 ~ 9999 : Reserved.
+
+  ### Free space
+   * 10000~ : User defined pakcet type. <br> free space.
 
  ## Extra data bit
-  * 1           : Start Segmentation Send.
-  * 1 << 1           : Segment Packet.
-  * 1 << 2 ~ 1 << 23 : SSocket Protocol Reversed.
-  * 1 << 24 ~        : User defined extra data bit.
+  ### SSocket Protocol
+   * 1 : Start Segmentation send.
+   * 1 << 1 : Segment Packet.
+   * 1 << 2 ~ 1 << 23 : Reserved.
+  ### Free space
+   * 1 << 24 ~        : User defined extra data bit.
