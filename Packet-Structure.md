@@ -21,7 +21,7 @@
    * 4 ~ 9999 : Reserved.
 
   ### Free space
-   * 10000~ : User defined pakcet type. <br> free space.
+   * 10000~ : User defined packet type. <br> free space.
 
  ## Extra data bit
   ### SSocket Protocol
