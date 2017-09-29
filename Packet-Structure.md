@@ -12,9 +12,9 @@
 
  ## Packet types
   ### SSocket Protocol
-   * 1 : Server Hello <br> Packet type for plaintext key exchange between server and client.
+   * 1 : Server Hello <br> Packet type for plain key exchange between server and client.
 
-   * 2 : Client Hello <br> Packet type for plaintext key exchange between server and client.
+   * 2 : Client Hello <br> Packet type for plain key exchange between server and client.
 
    * 3 : Data <br> Packet type for data transmission.
 
